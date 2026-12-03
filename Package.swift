@@ -14,14 +14,14 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/Valify-Solutions/ios-VIDVBiometrics-SPM.git", .exact("1.2.0")),
-        .package(url: "https://github.com/Valify-Solutions/VIDVDocKit-SPM.git", .exact("2.1.0")),
+        .package(url: "https://github.com/Valify-Solutions/VIDVDocKit-SPM.git", .exact("2.1.1")),
         .package(url: "https://github.com/Valify-Solutions/VIDVOtp-SPM.git", .exact("1.1.0")),
     ],
     targets: [
         .binaryTarget(
             name: "VIDVOrchestrator",
-            url: "https://valify-public-sdks.s3.eu-central-1.amazonaws.com/VIDVOrchestrator/1.2.1/VIDVOrchestrator.zip",
-            checksum: "acfa8656ca8ab0655c42e335b163be66b81a80b7196ab21ef12271c1970692b1"
+            url: "https://valify-public-sdks.s3.eu-central-1.amazonaws.com/VIDVOrchestrator/1.2.2/VIDVOrchestrator.zip",
+            checksum: "7065d5df76b600603515a94ca1dc73060d7dfa6ef828411dedfa130ac9f32180"
         ),
         .target(
             name: "VIDVOrchestratorDependencies",
